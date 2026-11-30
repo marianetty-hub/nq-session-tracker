@@ -2293,7 +2293,7 @@
     "ifm": 60,
     "ref_price": 26925.75,
     "notes": "El NQ sube +0,60 % a 26.925,75 (retrasado, Yahoo) prolongando el rebote semanal con memoria/AMD y Tesla (fusión con SpaceX según WSJ) al alza, pero el gap se diluye desde 27.165, NVDA cae ≈ −2 % ante las audiencias de Huang en el Congreso, y el 10Y en 4,94 %, el dólar y el crudo (Ormuz) pesan; sesgo alcista moderado con convicción baja.",
-    "result": null
+    "result": "up"
   },
   {
     "date": "2026-11-30",
@@ -2306,6 +2306,6 @@
     "ifm": 61,
     "ref_price": null,
     "notes": "Sin cambio de escenario: el NQ se mantiene en 26.927,25 (+0,61 %, retrasado) igual que a las 14:45 tras rebotar desde 26.879; Yahoo confirma NVDA −2,2 % en premarket compensada por TSM +3,2 %, AVGO +1,9 %, GOOGL +1,7 % y AMD +1,6 %, con 10Y (4,94 %), VIX, dólar y crudo planos; sesgo alcista moderado ligeramente reforzado a la espera del PMI de Chicago.",
-    "result": null
+    "result": "up"
   }
 ]
