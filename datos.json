@@ -2281,5 +2281,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario en Black Friday: el NQ cede −58 pts desde las 14:45 hasta 26.643,50 (+2,08 %, retrasado) pero mantiene el gap sobre el cierre del jueves (26.221), con 10Y plano en 4,91 %, VIX 25,6 algo al alza y sin premarket verificable de megacaps; sesgo alcista moderado con algo menos de convicción.",
     "result": "up"
+  },
+  {
+    "date": "2026-11-30",
+    "cp": "pre",
+    "up": 42,
+    "down": 28,
+    "flat": 30,
+    "bias": "up",
+    "conv": 40,
+    "ifm": 60,
+    "ref_price": 26925.75,
+    "notes": "El NQ sube +0,60 % a 26.925,75 (retrasado, Yahoo) prolongando el rebote semanal con memoria/AMD y Tesla (fusión con SpaceX según WSJ) al alza, pero el gap se diluye desde 27.165, NVDA cae ≈ −2 % ante las audiencias de Huang en el Congreso, y el 10Y en 4,94 %, el dólar y el crudo (Ormuz) pesan; sesgo alcista moderado con convicción baja.",
+    "result": null
   }
 ]
