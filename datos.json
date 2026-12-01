@@ -2319,7 +2319,7 @@
     "ifm": 58,
     "ref_price": 27229.0,
     "notes": "El NQ sube +0,47 % a 27.229 (retrasado, Yahoo) con VIX a la baja (20,9) y semis fuertes tras el lunes, pero el 10Y toca el 5,00 %, el WTI sube +2,9 % por Ormuz y quedan la audiencia a puerta cerrada de Huang (15:00) y el ISM/JOLTS (16:00); sesgo alcista moderado con convicción baja.",
-    "result": null
+    "result": "up"
   },
   {
     "date": "2026-12-01",
@@ -2332,6 +2332,6 @@
     "ifm": 56,
     "ref_price": null,
     "notes": "Sin cambio de escenario pero con ligero deterioro: el NQ cede a 27.190,50 (+0,33 %, retrasado) desde 27.229, con el WTI acelerando a 85,82 $ (+4,2 %, Ormuz) y el 10Y consolidado en 5,006 %, compensado por NVDA +3,7 % y semis (AMD, AVGO, TSM ≈ +2 %) en premarket; sesgo alcista moderado con convicción baja a la espera del ISM/JOLTS de las 16:00.",
-    "result": null
+    "result": "up"
   }
 ]
