@@ -2307,5 +2307,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: el NQ se mantiene en 26.927,25 (+0,61 %, retrasado) igual que a las 14:45 tras rebotar desde 26.879; Yahoo confirma NVDA −2,2 % en premarket compensada por TSM +3,2 %, AVGO +1,9 %, GOOGL +1,7 % y AMD +1,6 %, con 10Y (4,94 %), VIX, dólar y crudo planos; sesgo alcista moderado ligeramente reforzado a la espera del PMI de Chicago.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-01",
+    "cp": "pre",
+    "up": 41,
+    "down": 30,
+    "flat": 29,
+    "bias": "up",
+    "conv": 38,
+    "ifm": 58,
+    "ref_price": 27229.0,
+    "notes": "El NQ sube +0,47 % a 27.229 (retrasado, Yahoo) con VIX a la baja (20,9) y semis fuertes tras el lunes, pero el 10Y toca el 5,00 %, el WTI sube +2,9 % por Ormuz y quedan la audiencia a puerta cerrada de Huang (15:00) y el ISM/JOLTS (16:00); sesgo alcista moderado con convicción baja.",
+    "result": null
   }
 ]
