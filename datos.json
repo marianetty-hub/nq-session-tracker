@@ -2333,5 +2333,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario pero con ligero deterioro: el NQ cede a 27.190,50 (+0,33 %, retrasado) desde 27.229, con el WTI acelerando a 85,82 $ (+4,2 %, Ormuz) y el 10Y consolidado en 5,006 %, compensado por NVDA +3,7 % y semis (AMD, AVGO, TSM ≈ +2 %) en premarket; sesgo alcista moderado con convicción baja a la espera del ISM/JOLTS de las 16:00.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-02",
+    "cp": "pre",
+    "up": 34,
+    "down": 37,
+    "flat": 29,
+    "bias": "down",
+    "conv": 30,
+    "ifm": 46,
+    "ref_price": 27490.25,
+    "notes": "El NQ cede −0,26 % a 27.490,25 (retrasado, Yahoo) por rotación fuera de semis (MRVL −5,5 % tras resultados, NVDA −1,2 % tras admitir Huang desvío de chips a China, AMD/MU/INTC ≈ −2 %), amortiguada por MSFT/AAPL/AMZN al alza, VIX en 19,2 y Dow +0,7 %, con el 10Y anclado sobre el 5 %; sesgo bajista leve con convicción baja.",
+    "result": null
   }
 ]
