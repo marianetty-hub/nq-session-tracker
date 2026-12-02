@@ -2346,5 +2346,18 @@
     "ref_price": 27490.25,
     "notes": "El NQ cede −0,26 % a 27.490,25 (retrasado, Yahoo) por rotación fuera de semis (MRVL −5,5 % tras resultados, NVDA −1,2 % tras admitir Huang desvío de chips a China, AMD/MU/INTC ≈ −2 %), amortiguada por MSFT/AAPL/AMZN al alza, VIX en 19,2 y Dow +0,7 %, con el 10Y anclado sobre el 5 %; sesgo bajista leve con convicción baja.",
     "result": null
+  },
+  {
+    "date": "2026-12-02",
+    "cp": "update",
+    "up": 31,
+    "down": 40,
+    "flat": 29,
+    "bias": "down",
+    "conv": 33,
+    "ifm": 43,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario pero con deterioro: el NQ amplía la caída a −0,48 % (27.432, retrasado) por una rotación más profunda fuera de semis (NVDA −1,6 %, AMD −2,5 %, MRVL −6,2 %), el ES se queda en +0,09 % y el 10Y sube a 5,066 %, con VIX estable en 19,2; sesgo bajista leve con convicción baja.",
+    "result": null
   }
 ]
