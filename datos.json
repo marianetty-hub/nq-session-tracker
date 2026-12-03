@@ -2371,7 +2371,7 @@
     "ifm": 38,
     "ref_price": 27206.0,
     "notes": "El NQ cae −0,76 % a 27.206 (retrasado, Yahoo) en una venta amplia de riesgo (ES −0,90 %, YM −0,96 %) por el desplome del bitcoin (≈ −12 %, mínimos de 2024) ligado a temores de seguridad criptográfica por la IA, NVDA −2,7 % ante la comparecencia de Huang en el Senado y megacaps −1/−2 %, con VIX en 20,9 y subida de tipos de la Fed descontada, amortiguado por el 10Y en 5,024 % y el WTI −2,5 %; sesgo bajista con convicción baja-media.",
-    "result": null
+    "result": "up"
   },
   {
     "date": "2026-12-03",
@@ -2384,6 +2384,6 @@
     "ifm": 41,
     "ref_price": null,
     "notes": "Sin cambio de escenario pero con mejora: el NQ reduce la caída a −0,44 % (27.295, retrasado) con el VIX cediendo a 20,1 y el bitcoin estabilizado, aunque NVDA empeora a −3,1 % antes de la comparecencia de Huang en el Senado (16:00 CET, junto al ISM servicios) y el 10Y repunta a 5,044 %; sesgo bajista leve con convicción baja.",
-    "result": null
+    "result": "up"
   }
 ]
