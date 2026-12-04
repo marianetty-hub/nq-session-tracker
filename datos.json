@@ -2397,7 +2397,7 @@
     "ifm": 37,
     "ref_price": 27251.25,
     "notes": "El NQ cae −1,47 % a 27.251,25 (retrasado, Yahoo) en una venta selectiva de IA y semis (−4/−5 %) por el informe del WSJ sobre ingresos de OpenAI ≈20 % bajo objetivo y NVDA −4,1 % tras el Senado, mientras ES −0,46 % y YM +0,22 %; el empleo de noviembre (−6K vs +86/90K) baja el 10Y a 5,03 % y el NQ rebota 320 pts desde mínimos; sesgo bajista leve con convicción baja.",
-    "result": null
+    "result": "down"
   },
   {
     "date": "2026-12-04",
@@ -2410,6 +2410,6 @@
     "ifm": 34,
     "ref_price": null,
     "notes": "Sin cambio de escenario pero con sesgo bajista reforzado: NVDA amplía la caída a −7,2 % por un informe de Semafor (no confirmado) sobre el retraso de su 10-Q y el NQ devuelve el rebote del empleo hasta 27.193 (−1,68 %, retrasado), con semis −4/−6 %, mientras YM +0,41 %, RTY +0,30 % y VIX 19,5 muestran una caída selectiva en tecnología; el 10Y sube a 5,046 %.",
-    "result": null
+    "result": "down"
   }
 ]
