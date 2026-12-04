@@ -2385,5 +2385,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario pero con mejora: el NQ reduce la caída a −0,44 % (27.295, retrasado) con el VIX cediendo a 20,1 y el bitcoin estabilizado, aunque NVDA empeora a −3,1 % antes de la comparecencia de Huang en el Senado (16:00 CET, junto al ISM servicios) y el 10Y repunta a 5,044 %; sesgo bajista leve con convicción baja.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-04",
+    "cp": "pre",
+    "up": 34,
+    "down": 38,
+    "flat": 28,
+    "bias": "down",
+    "conv": 30,
+    "ifm": 37,
+    "ref_price": 27251.25,
+    "notes": "El NQ cae −1,47 % a 27.251,25 (retrasado, Yahoo) en una venta selectiva de IA y semis (−4/−5 %) por el informe del WSJ sobre ingresos de OpenAI ≈20 % bajo objetivo y NVDA −4,1 % tras el Senado, mientras ES −0,46 % y YM +0,22 %; el empleo de noviembre (−6K vs +86/90K) baja el 10Y a 5,03 % y el NQ rebota 320 pts desde mínimos; sesgo bajista leve con convicción baja.",
+    "result": null
   }
 ]
