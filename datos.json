@@ -2411,5 +2411,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario pero con sesgo bajista reforzado: NVDA amplía la caída a −7,2 % por un informe de Semafor (no confirmado) sobre el retraso de su 10-Q y el NQ devuelve el rebote del empleo hasta 27.193 (−1,68 %, retrasado), con semis −4/−6 %, mientras YM +0,41 %, RTY +0,30 % y VIX 19,5 muestran una caída selectiva en tecnología; el 10Y sube a 5,046 %.",
     "result": "down"
+  },
+  {
+    "date": "2026-12-07",
+    "cp": "pre",
+    "up": 27,
+    "down": 47,
+    "flat": 26,
+    "bias": "down",
+    "conv": 44,
+    "ifm": 30,
+    "ref_price": 26627.5,
+    "notes": "El NQ cae −1,15 % a 26.627,50 (retrasado, Yahoo) y presiona el mínimo overnight por una nueva venta en semis (NVDA −5,5 % tras presentar el NT 10-Q y retirar sus certificaciones de control interno; AMD y MU −6 %) y en Tesla (−8,7 % al romper con SpaceX), con ES −0,45 %, YM plano, VIX 22,7 y una subida de 25 pb de la Fed descontada para el miércoles; sesgo bajista con convicción media-baja.",
+    "result": null
   }
 ]
