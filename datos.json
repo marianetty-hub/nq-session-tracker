@@ -2424,5 +2424,18 @@
     "ref_price": 26627.5,
     "notes": "El NQ cae −1,15 % a 26.627,50 (retrasado, Yahoo) y presiona el mínimo overnight por una nueva venta en semis (NVDA −5,5 % tras presentar el NT 10-Q y retirar sus certificaciones de control interno; AMD y MU −6 %) y en Tesla (−8,7 % al romper con SpaceX), con ES −0,45 %, YM plano, VIX 22,7 y una subida de 25 pb de la Fed descontada para el miércoles; sesgo bajista con convicción media-baja.",
     "result": null
+  },
+  {
+    "date": "2026-12-07",
+    "cp": "update",
+    "up": 28,
+    "down": 46,
+    "flat": 26,
+    "bias": "down",
+    "conv": 42,
+    "ifm": 31,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: el NQ marca un nuevo mínimo en 26.580,75 sin continuación y vuelve a 26.630,75 (−1,14 %, retrasado), con NVDA −5,6 %, AMD −5,8 % y TSLA −9,1 % frente a las megacaps al alza (META +2,0 %, GOOGL +1,6 %), mientras VIX 22,7, 10Y 5,02 % y ES −0,45 % siguen sin cambios; sesgo bajista con convicción media-baja.",
+    "result": null
   }
 ]
