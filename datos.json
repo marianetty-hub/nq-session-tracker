@@ -2450,5 +2450,18 @@
     "ref_price": 26608.25,
     "notes": "Rebote técnico frágil: el NQ sube +0,44 % a 26.608,25 (retrasado, Yahoo) con los semis en verde en premarket (NVDA +0,8 %, AMD y MU +1,6 %) y META +2,4 %, pero ha devuelto ≈133 pts desde el máximo overnight; VIX 22,4, 10Y en 5,00 % y FOMC empezando hoy (subida de 25 pb descontada para mañana) limitan la convicción; sesgo alcista débil.",
     "result": null
+  },
+  {
+    "date": "2026-12-08",
+    "cp": "update",
+    "up": 43,
+    "down": 31,
+    "flat": 26,
+    "bias": "up",
+    "conv": 36,
+    "ifm": 53,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: el NQ sigue estancado en 26.599,75 (+0,41 %, retrasado) tras una productividad Q3 mejor de lo esperado (4,9 % frente a 4,5 %; CLU −2,0 %) que lleva el 10Y a 4,993 %, con NVDA +1,0 %, META +2,1 % y el VIX repuntando a 22,6; sesgo alcista débil con convicción baja antes del FOMC.",
+    "result": null
   }
 ]
