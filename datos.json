@@ -2437,5 +2437,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: el NQ marca un nuevo mínimo en 26.580,75 sin continuación y vuelve a 26.630,75 (−1,14 %, retrasado), con NVDA −5,6 %, AMD −5,8 % y TSLA −9,1 % frente a las megacaps al alza (META +2,0 %, GOOGL +1,6 %), mientras VIX 22,7, 10Y 5,02 % y ES −0,45 % siguen sin cambios; sesgo bajista con convicción media-baja.",
     "result": "down"
+  },
+  {
+    "date": "2026-12-08",
+    "cp": "pre",
+    "up": 43,
+    "down": 32,
+    "flat": 25,
+    "bias": "up",
+    "conv": 36,
+    "ifm": 52,
+    "ref_price": 26608.25,
+    "notes": "Rebote técnico frágil: el NQ sube +0,44 % a 26.608,25 (retrasado, Yahoo) con los semis en verde en premarket (NVDA +0,8 %, AMD y MU +1,6 %) y META +2,4 %, pero ha devuelto ≈133 pts desde el máximo overnight; VIX 22,4, 10Y en 5,00 % y FOMC empezando hoy (subida de 25 pb descontada para mañana) limitan la convicción; sesgo alcista débil.",
+    "result": null
   }
 ]
