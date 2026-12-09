@@ -2463,5 +2463,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: el NQ sigue estancado en 26.599,75 (+0,41 %, retrasado) tras una productividad Q3 mejor de lo esperado (4,9 % frente a 4,5 %; CLU −2,0 %) que lleva el 10Y a 4,993 %, con NVDA +1,0 %, META +2,1 % y el VIX repuntando a 22,6; sesgo alcista débil con convicción baja antes del FOMC.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-09",
+    "cp": "pre",
+    "up": 32,
+    "down": 42,
+    "flat": 26,
+    "bias": "down",
+    "conv": 34,
+    "ifm": 41,
+    "ref_price": 26578.0,
+    "notes": "Día de FOMC con sesgo bajista débil: el NQ cae −0,51 % a 26.578,00 (retrasado, Yahoo) lastrado por Microsoft (−2,8 % premarket) y el equipo de semis, aunque ha recortado la mitad de la caída con NVDA +1,9 % y el 10Y en 4,975 %; la subida de 25 pb (20:00 CET), el dot plot, el 10-Q de NVIDIA y Broadcom tras el cierre concentran el riesgo.",
+    "result": null
   }
 ]
