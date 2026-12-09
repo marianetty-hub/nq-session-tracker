@@ -2476,5 +2476,18 @@
     "ref_price": 26578.0,
     "notes": "Día de FOMC con sesgo bajista débil: el NQ cae −0,51 % a 26.578,00 (retrasado, Yahoo) lastrado por Microsoft (−2,8 % premarket) y el equipo de semis, aunque ha recortado la mitad de la caída con NVDA +1,9 % y el 10Y en 4,975 %; la subida de 25 pb (20:00 CET), el dot plot, el 10-Q de NVIDIA y Broadcom tras el cierre concentran el riesgo.",
     "result": null
+  },
+  {
+    "date": "2026-12-09",
+    "cp": "update",
+    "up": 34,
+    "down": 40,
+    "flat": 26,
+    "bias": "down",
+    "conv": 34,
+    "ifm": 43,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: el NQ recorta la caída a −0,36 % (26.615,75, retrasado) con el VIX en 21,9, pero Microsoft sigue cayendo un 2,6 % en premarket, el 10-Q de NVIDIA no está confirmado y el FOMC se publica a las 20:00 CET; sesgo bajista débil.",
+    "result": null
   }
 ]
