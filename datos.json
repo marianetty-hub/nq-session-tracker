@@ -2502,5 +2502,18 @@
     "ref_price": 26622.25,
     "notes": "Sesgo bajista moderado tras el FOMC restrictivo (subida a 4,00-4,25 % y dot plot 2027 en 4,6 %): el NQ cae −0,97 % a 26.622,25 (retrasado, Yahoo) con dudas sobre la financiación de la IA (10-Q de NVIDIA) y Adobe −6,1 %, que Broadcom (+1,8 %) solo compensa en parte; el IPC subyacente suave (0,2 %) no ha provocado rebote.",
     "result": null
+  },
+  {
+    "date": "2026-12-10",
+    "cp": "update",
+    "up": 27,
+    "down": 49,
+    "flat": 24,
+    "bias": "down",
+    "conv": 44,
+    "ifm": 35,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario, sesgo bajista reforzado: el NQ amplía la caída a −1,13 % (26.580,50, retrasado) con nuevo mínimo posterior al IPC en 26.496,50, VIX 21,9 y DXY 105,16, mientras NVIDIA gira a −1,4 % y Broadcom recorta su subida a +0,6 %.",
+    "result": null
   }
 ]
