@@ -2489,5 +2489,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: el NQ recorta la caída a −0,36 % (26.615,75, retrasado) con el VIX en 21,9, pero Microsoft sigue cayendo un 2,6 % en premarket, el 10-Q de NVIDIA no está confirmado y el FOMC se publica a las 20:00 CET; sesgo bajista débil.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-10",
+    "cp": "pre",
+    "up": 30,
+    "down": 45,
+    "flat": 25,
+    "bias": "down",
+    "conv": 40,
+    "ifm": 38,
+    "ref_price": 26622.25,
+    "notes": "Sesgo bajista moderado tras el FOMC restrictivo (subida a 4,00-4,25 % y dot plot 2027 en 4,6 %): el NQ cae −0,97 % a 26.622,25 (retrasado, Yahoo) con dudas sobre la financiación de la IA (10-Q de NVIDIA) y Adobe −6,1 %, que Broadcom (+1,8 %) solo compensa en parte; el IPC subyacente suave (0,2 %) no ha provocado rebote.",
+    "result": null
   }
 ]
