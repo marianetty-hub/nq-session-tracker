@@ -2515,5 +2515,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario, sesgo bajista reforzado: el NQ amplía la caída a −1,13 % (26.580,50, retrasado) con nuevo mínimo posterior al IPC en 26.496,50, VIX 21,9 y DXY 105,16, mientras NVIDIA gira a −1,4 % y Broadcom recorta su subida a +0,6 %.",
     "result": "down"
+  },
+  {
+    "date": "2026-12-11",
+    "cp": "pre",
+    "up": 38,
+    "down": 34,
+    "flat": 28,
+    "bias": "up",
+    "conv": 30,
+    "ifm": 50,
+    "ref_price": 26072.0,
+    "notes": "Sesgo alcista débil (rebote técnico): el NQ sube +0,22 % a 26.072,00 (retrasado, Yahoo) tras la caída de más del 3 % del jueves, apoyado en el crudo (−5,3 %), el 10Y a la baja y semis de EE. UU. en verde pese al desplome de los chips asiáticos; VIX en 25,8 y plazo de cierre del gobierno hoy limitan la convicción.",
+    "result": null
   }
 ]
