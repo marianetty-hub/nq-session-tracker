@@ -2553,7 +2553,7 @@
     "ifm": 47,
     "ref_price": 26332.75,
     "notes": "Sesgo bajista muy débil (33/35/32): el NQ devuelve el rebote nocturno (máx. 26.560) y queda plano en 26.332,75 (+0,04 %, retrasado, Yahoo), rezagado frente a ES y RTY, con DXY y crudo al alza y VIX 23,6; semis sin continuidad tras el rally del viernes y Oracle tras el cierre.",
-    "result": null
+    "result": "down"
   },
   {
     "date": "2026-12-14",
@@ -2566,6 +2566,6 @@
     "ifm": 50,
     "ref_price": null,
     "notes": "Sin cambio de escenario de fondo: el sesgo pasa a alcista muy débil (37/32/31) porque el NQ recupera hasta 26.401 (+0,30 %, retrasado) y casi iguala al ES (+0,34 %), con el 10Y en 4,871 %, el DXY cediendo y el VIX en 23,3; sin noticias nuevas verificadas y con semis mixtos (NVDA −0,3 %, AVGO +0,7 %) a la espera de Oracle.",
-    "result": null
+    "result": "down"
   }
 ]
