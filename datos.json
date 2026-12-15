@@ -2579,7 +2579,7 @@
     "ifm": 56,
     "ref_price": 26455.0,
     "notes": "Sesgo alcista débil-moderado (42/31/27): el NQ (ya contrato de marzo, NQH27) rebota a 26.455 (+0,74 %, retrasado, Yahoo) liderando frente a ES/YM/RTY gracias a Oracle (+5 % premarket tras batir) y a Meta/MU, con el VIX cediendo a 23,4, aunque el PPI subyacente caliente (+0,4 % frente a +0,2 %) recortó parte de la subida.",
-    "result": null
+    "result": "down"
   },
   {
     "date": "2026-12-15",
@@ -2592,6 +2592,6 @@
     "ifm": 57,
     "ref_price": null,
     "notes": "Sin cambio de escenario: alcista débil-moderado (43/30/27); el NQ (NQH27) absorbe el retroceso posterior al PPI y sube a 26.473,25 (+0,81 %, retrasado), liderando frente al ES (+0,55 %), con ORCL +5,3 % y MSFT/AMD/AVGO mejorando en premarket, aunque NVDA/TSM siguen planos, el VIX rebota a 23,65 y el 10Y sigue en 4,867 %.",
-    "result": null
+    "result": "down"
   }
 ]
