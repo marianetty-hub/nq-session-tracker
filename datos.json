@@ -2567,5 +2567,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario de fondo: el sesgo pasa a alcista muy débil (37/32/31) porque el NQ recupera hasta 26.401 (+0,30 %, retrasado) y casi iguala al ES (+0,34 %), con el 10Y en 4,871 %, el DXY cediendo y el VIX en 23,3; sin noticias nuevas verificadas y con semis mixtos (NVDA −0,3 %, AVGO +0,7 %) a la espera de Oracle.",
     "result": "down"
+  },
+  {
+    "date": "2026-12-15",
+    "cp": "pre",
+    "up": 42,
+    "down": 31,
+    "flat": 27,
+    "bias": "up",
+    "conv": 32,
+    "ifm": 56,
+    "ref_price": 26455.0,
+    "notes": "Sesgo alcista débil-moderado (42/31/27): el NQ (ya contrato de marzo, NQH27) rebota a 26.455 (+0,74 %, retrasado, Yahoo) liderando frente a ES/YM/RTY gracias a Oracle (+5 % premarket tras batir) y a Meta/MU, con el VIX cediendo a 23,4, aunque el PPI subyacente caliente (+0,4 % frente a +0,2 %) recortó parte de la subida.",
+    "result": null
   }
 ]
