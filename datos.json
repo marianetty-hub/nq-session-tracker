@@ -2606,5 +2606,18 @@
     "ref_price": 26356.5,
     "notes": "Sesgo alcista moderado de baja convicción (44/32/24): el NQ (NQH27) rebota a 26.356,5 (+1,31 %, retrasado, Yahoo) liderando con claridad frente a ES/YM/RTY gracias a los semis (AMD +6,6 %, MU +4,5 %, SMH +3,7 % premarket) y a unas ventas minoristas en línea (0,0 %), con el VIX en 24,4, aunque persisten el riesgo Nvidia/China, la Fed en ciclo de subidas y el patrón de ventas en los rebotes de los dos días anteriores.",
     "result": null
+  },
+  {
+    "date": "2026-12-16",
+    "cp": "update",
+    "up": 45,
+    "down": 31,
+    "flat": 24,
+    "bias": "up",
+    "conv": 35,
+    "ifm": 58,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: alcista moderado de baja convicción (45/31/24); el NQ (NQH27) sube a 26.373,25 (+1,37 %, retrasado) liderando frente al ES (+0,55 %) con los semis ampliando el rebote en premarket (SMH +4,15 %, AMD +7,2 %, MU +6,0 %, NVDA +2,4 %), aunque sin superar el máximo overnight (26.402,5), con el 10Y en 4,879 %, el VIX plano en 24,3 y un titular restrictivo de Bowman (Fed).",
+    "result": null
   }
 ]
