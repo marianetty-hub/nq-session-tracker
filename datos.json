@@ -2593,5 +2593,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: alcista débil-moderado (43/30/27); el NQ (NQH27) absorbe el retroceso posterior al PPI y sube a 26.473,25 (+0,81 %, retrasado), liderando frente al ES (+0,55 %), con ORCL +5,3 % y MSFT/AMD/AVGO mejorando en premarket, aunque NVDA/TSM siguen planos, el VIX rebota a 23,65 y el 10Y sigue en 4,867 %.",
     "result": "down"
+  },
+  {
+    "date": "2026-12-16",
+    "cp": "pre",
+    "up": 44,
+    "down": 32,
+    "flat": 24,
+    "bias": "up",
+    "conv": 34,
+    "ifm": 57,
+    "ref_price": 26356.5,
+    "notes": "Sesgo alcista moderado de baja convicción (44/32/24): el NQ (NQH27) rebota a 26.356,5 (+1,31 %, retrasado, Yahoo) liderando con claridad frente a ES/YM/RTY gracias a los semis (AMD +6,6 %, MU +4,5 %, SMH +3,7 % premarket) y a unas ventas minoristas en línea (0,0 %), con el VIX en 24,4, aunque persisten el riesgo Nvidia/China, la Fed en ciclo de subidas y el patrón de ventas en los rebotes de los dos días anteriores.",
+    "result": null
   }
 ]
