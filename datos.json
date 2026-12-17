@@ -2632,5 +2632,18 @@
     "ref_price": 26921.25,
     "notes": "Sesgo alcista moderado (47/30/23): el NQ (NQH27) sube a 26.921,25 (+1,51 %, retrasado, Yahoo) liderando frente a ES/YM/RTY gracias a los semis (NVDA +4,6 %, SMH +2,8 % premarket), aunque cede ≈145 pts desde el máximo (27.064,5) por el repunte del 10Y a 4,95 % tras peticiones de desempleo en mínimos desde 1969 (181K), la subida del BCE y el crudo en 80,5 $, con Micron tras el cierre y vencimiento trimestral mañana.",
     "result": null
+  },
+  {
+    "date": "2026-12-17",
+    "cp": "update",
+    "up": 48,
+    "down": 29,
+    "flat": 23,
+    "bias": "up",
+    "conv": 41,
+    "ifm": 62,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: alcista moderado (48/29/23); el NQ (NQH27) sube a 26.973,5 (+1,71 %, retrasado) liderando frente al ES (+1,17 %) con los semis ampliando ganancias en premarket (NVDA +5,5 %, AMD +3,6 %, SMH +3,4 %), aunque sin recuperar el máximo overnight (27.064,5), con el 10Y estancado en 4,95 %, el WTI en 80,6 $, Goolsbee (Fed) restrictivo y Lutnick testificando sobre chips de Nvidia en China.",
+    "result": null
   }
 ]
