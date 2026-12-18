@@ -2657,7 +2657,7 @@
     "ifm": 43,
     "ref_price": 27497.5,
     "notes": "Sesgo bajista moderado (31/43/26): el NQ (NQH27) cae a 27.497,5 (−0,62 %, retrasado, Yahoo) y es el índice más débil tras el rally de ayer, lastrado por Micron (−6,6 % en premarket pese a batir previsiones) y los semis (SMH −2,1 %), con el 10Y en 4,98 %, la subida del BoJ al 1,5 % y el vencimiento trimestral hoy.",
-    "result": null
+    "result": "up"
   },
   {
     "date": "2026-12-18",
@@ -2670,6 +2670,6 @@
     "ifm": 45,
     "ref_price": null,
     "notes": "Sin cambio de escenario: bajista moderado algo más débil (33/41/26); el NQ (NQH27) recorta a 27.545,25 (−0,44 %, retrasado) y los semis reducen pérdidas en premarket (SMH −1,6 %, NVDA −1,0 %, MU −6,4 %), sin recuperar el máximo overnight (27.608,75), mientras el 10Y sube a 4,991 % (máximo del día) y Williams (Fed NY) pide una política más restrictiva.",
-    "result": null
+    "result": "up"
   }
 ]
