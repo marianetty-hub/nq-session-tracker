@@ -2645,5 +2645,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: alcista moderado (48/29/23); el NQ (NQH27) sube a 26.973,5 (+1,71 %, retrasado) liderando frente al ES (+1,17 %) con los semis ampliando ganancias en premarket (NVDA +5,5 %, AMD +3,6 %, SMH +3,4 %), aunque sin recuperar el máximo overnight (27.064,5), con el 10Y estancado en 4,95 %, el WTI en 80,6 $, Goolsbee (Fed) restrictivo y Lutnick testificando sobre chips de Nvidia en China.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-18",
+    "cp": "pre",
+    "up": 31,
+    "down": 43,
+    "flat": 26,
+    "bias": "down",
+    "conv": 36,
+    "ifm": 43,
+    "ref_price": 27497.5,
+    "notes": "Sesgo bajista moderado (31/43/26): el NQ (NQH27) cae a 27.497,5 (−0,62 %, retrasado, Yahoo) y es el índice más débil tras el rally de ayer, lastrado por Micron (−6,6 % en premarket pese a batir previsiones) y los semis (SMH −2,1 %), con el 10Y en 4,98 %, la subida del BoJ al 1,5 % y el vencimiento trimestral hoy.",
+    "result": null
   }
 ]
