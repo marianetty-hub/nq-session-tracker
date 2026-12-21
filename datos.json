@@ -2671,5 +2671,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: bajista moderado algo más débil (33/41/26); el NQ (NQH27) recorta a 27.545,25 (−0,44 %, retrasado) y los semis reducen pérdidas en premarket (SMH −1,6 %, NVDA −1,0 %, MU −6,4 %), sin recuperar el máximo overnight (27.608,75), mientras el 10Y sube a 4,991 % (máximo del día) y Williams (Fed NY) pide una política más restrictiva.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-21",
+    "cp": "pre",
+    "up": 44,
+    "down": 30,
+    "flat": 26,
+    "bias": "up",
+    "conv": 38,
+    "ifm": 58,
+    "ref_price": 28238.5,
+    "notes": "Sesgo alcista moderado (44/30/26): el NQ (NQH27) sube a 28.238,5 (+0,42 %, retrasado, Yahoo) prolongando el rally de 3 días con las Magníficas 7 al alza en premarket (GOOGL +3,7 %, META +2,1 %), aunque los semis van rezagados (SMH −0,9 %), el 10Y supera el 5 % y la Cámara vota hoy restricciones a la exportación de chips de IA.",
+    "result": null
   }
 ]
