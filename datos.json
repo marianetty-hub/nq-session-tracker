@@ -2684,5 +2684,18 @@
     "ref_price": 28238.5,
     "notes": "Sesgo alcista moderado (44/30/26): el NQ (NQH27) sube a 28.238,5 (+0,42 %, retrasado, Yahoo) prolongando el rally de 3 días con las Magníficas 7 al alza en premarket (GOOGL +3,7 %, META +2,1 %), aunque los semis van rezagados (SMH −0,9 %), el 10Y supera el 5 % y la Cámara vota hoy restricciones a la exportación de chips de IA.",
     "result": null
+  },
+  {
+    "date": "2026-12-21",
+    "cp": "update",
+    "up": 45,
+    "down": 29,
+    "flat": 26,
+    "bias": "up",
+    "conv": 39,
+    "ifm": 59,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: alcista moderado algo más firme (45/29/26); el NQ (NQH27) se mantiene en 28.242,5 (+0,44 %, retrasado) tras tocar 28.186,75, con las Magníficas 7 ampliando ganancias en premarket (MSFT, AMZN y NVDA ~+2 %, GOOGL +3,8 %) y los semis recortando pérdidas (SMH −0,55 %), frente a un 10Y en máximos del día (5,011 %), el WTI en 81,7 $ y la votación de chips en la Cámara aún sin resultado.",
+    "result": null
   }
 ]
