@@ -2710,5 +2710,18 @@
     "ref_price": 27793.0,
     "notes": "Sesgo bajista (27/50/23): el NQ (NQH27) cae a 27.793 (−1,36 %, retrasado, Yahoo) y es el índice más débil tras aprobar la Cámara por 331-0 las restricciones a la exportación de chips de IA, con los semis hundidos en premarket (SMH −5,1 %, NVDA −5,2 %, AMD −5,8 %), el 10Y en 5,02 % y el WTI +3,4 %, a la espera de la confianza del consumidor (16:00 CET) y la subasta a 20 años.",
     "result": null
+  },
+  {
+    "date": "2026-12-22",
+    "cp": "update",
+    "up": 29,
+    "down": 48,
+    "flat": 23,
+    "bias": "down",
+    "conv": 43,
+    "ifm": 36,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: bajista algo menos intenso (29/48/23); el NQ (NQH27) recorta la caída a 27.853,5 (−1,15 %, retrasado) y los semis reducen pérdidas en premarket (SMH −4,6 %, NVDA −4,8 %, AMD −5,2 %), pero sigue por debajo del mínimo del lunes (27.972,5), con el 10Y en 5,02 %, el WTI en 84,3 $ y la ley de chips pendiente de la firma de Trump.",
+    "result": null
   }
 ]
