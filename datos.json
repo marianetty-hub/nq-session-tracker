@@ -2697,5 +2697,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: alcista moderado algo más firme (45/29/26); el NQ (NQH27) se mantiene en 28.242,5 (+0,44 %, retrasado) tras tocar 28.186,75, con las Magníficas 7 ampliando ganancias en premarket (MSFT, AMZN y NVDA ~+2 %, GOOGL +3,8 %) y los semis recortando pérdidas (SMH −0,55 %), frente a un 10Y en máximos del día (5,011 %), el WTI en 81,7 $ y la votación de chips en la Cámara aún sin resultado.",
     "result": "down"
+  },
+  {
+    "date": "2026-12-22",
+    "cp": "pre",
+    "up": 27,
+    "down": 50,
+    "flat": 23,
+    "bias": "down",
+    "conv": 45,
+    "ifm": 34,
+    "ref_price": 27793.0,
+    "notes": "Sesgo bajista (27/50/23): el NQ (NQH27) cae a 27.793 (−1,36 %, retrasado, Yahoo) y es el índice más débil tras aprobar la Cámara por 331-0 las restricciones a la exportación de chips de IA, con los semis hundidos en premarket (SMH −5,1 %, NVDA −5,2 %, AMD −5,8 %), el 10Y en 5,02 % y el WTI +3,4 %, a la espera de la confianza del consumidor (16:00 CET) y la subasta a 20 años.",
+    "result": null
   }
 ]
