@@ -2761,7 +2761,7 @@
     "ifm": 59,
     "ref_price": 28224.25,
     "notes": "Sesgo alcista moderado con convicción baja (43/27/30): el NQ (NQH27) sube a 28.224,25 (+0,29 %, retrasado, Yahoo) tras prorrogar EE. UU. y China su tregua comercial hasta julio de 2027, con MSFT +0,9 % en premarket y los semis casi planos (SMH −0,1 %, NVDA −0,6 %), el 10Y en 5,03 %, la ley de chips pendiente de Trump (plazo: 1 de enero) y sesión reducida hasta las 19:00 CET.",
-    "result": null
+    "result": "up"
   },
   {
     "date": "2026-12-24",
@@ -2774,6 +2774,6 @@
     "ifm": 60,
     "ref_price": null,
     "notes": "Sin cambio de escenario: alcista moderado con convicción baja (44/26/30); el NQ (NQH27) sigue casi inmóvil en 28.221,25 (+0,28 %, retrasado), con NVDA recortando su caída al −0,2 % y el SMH plano en premarket, el VIX en 15,42, el 10Y en 5,03 %, el WTI en 80,3 $ y la ley de chips aún sin firma ni veto de Trump.",
-    "result": null
+    "result": "up"
   }
 ]
