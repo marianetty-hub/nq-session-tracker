@@ -2775,5 +2775,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: alcista moderado con convicción baja (44/26/30); el NQ (NQH27) sigue casi inmóvil en 28.221,25 (+0,28 %, retrasado), con NVDA recortando su caída al −0,2 % y el SMH plano en premarket, el VIX en 15,42, el 10Y en 5,03 %, el WTI en 80,3 $ y la ley de chips aún sin firma ni veto de Trump.",
     "result": "up"
+  },
+  {
+    "date": "2026-12-25",
+    "cp": "pre",
+    "up": 2,
+    "down": 3,
+    "flat": 95,
+    "bias": "flat",
+    "conv": 90,
+    "ifm": 48,
+    "ref_price": 28272.5,
+    "notes": "Festivo de Navidad, sin sesión de contado ni de futuros: lateral por ausencia de negociación (2/3/95), no comparable con sesiones reales; ref. 28.272,50 es el cierre del jueves 24-12 (+0,46 %, Yahoo), y el riesgo pasa a la reapertura tras anunciar Trump que firmará la ley de chips y prometer China contramedidas.",
+    "result": null
   }
 ]
