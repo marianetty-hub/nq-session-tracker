@@ -2788,5 +2788,18 @@
     "ref_price": 28272.5,
     "notes": "Festivo de Navidad, sin sesión de contado ni de futuros: lateral por ausencia de negociación (2/3/95), no comparable con sesiones reales; ref. 28.272,50 es el cierre del jueves 24-12 (+0,46 %, Yahoo), y el riesgo pasa a la reapertura tras anunciar Trump que firmará la ley de chips y prometer China contramedidas.",
     "result": null
+  },
+  {
+    "date": "2026-12-25",
+    "cp": "update",
+    "up": 2,
+    "down": 3,
+    "flat": 95,
+    "bias": "flat",
+    "conv": 90,
+    "ifm": 48,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: festivo de Navidad, sin sesión de contado ni de futuros (2/3/95), no comparable con sesiones reales; sin cotización del NQ desde el jueves ni noticias nuevas desde las 14:45, con la ley de chips aún sin firma confirmada y China sin concretar contramedidas.",
+    "result": null
   }
 ]
