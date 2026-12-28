@@ -2813,7 +2813,7 @@
     "ifm": 37,
     "ref_price": 28064.25,
     "notes": "Sesgo bajista moderado con convicción baja (32/42/26): el NQ (NQH27) cae a 28.064,25 (−0,74 %, retrasado, Yahoo) tras el ataque de EE. UU. a Cuba y el anuncio de Trump de que la ley de chips entrará en vigor sin su firma, con los semis a la baja en premarket (SMH −1,6 %, MU −3,0 %, NVDA −1,8 %) y el VIX en 17,07, aunque el NQ ya rebota desde 27.861 y el 10Y está estable en 5,02 %.",
-    "result": null
+    "result": "up"
   },
   {
     "date": "2026-12-28",
@@ -2826,6 +2826,6 @@
     "ifm": 38,
     "ref_price": null,
     "notes": "Sin cambio de escenario: bajista moderado con convicción baja (33/41/26); el NQ (NQH27) recorta la caída a 28.100,25 (−0,61 %, retrasado) con AAPL +0,5 % y MSFT −0,3 % en premarket, pero los semis no acompañan (SMH −1,6 %, MU −4,5 %), Cuba rompe relaciones diplomáticas con EE. UU., el VIX está en 16,91, el 10Y en 5,02 % y la rueda de prensa de Trump coincide con la apertura (15:30 CET).",
-    "result": null
+    "result": "up"
   }
 ]
