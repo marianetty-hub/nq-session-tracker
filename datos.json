@@ -2239,7 +2239,7 @@
     "bias": "flat",
     "conv": 35,
     "ifm": 58,
-    "ref_price": 26295.0,
+    "ref_price": 26295,
     "notes": "Festivo de Acción de Gracias (contado de EE. UU. cerrado): el NQ sube +0,75 % a 26.295,00 (retrasado, Yahoo) prolongando el rebote del miércoles con Asia y Europa al alza y aranceles vistos menos graves, pero la sesión Globex corta y sin liquidez, el aviso de S&P sobre NVDA y los bonos algo a la baja dejan sesgo lateral con inclinación alcista.",
     "result": "down"
   },
@@ -2317,7 +2317,7 @@
     "bias": "up",
     "conv": 38,
     "ifm": 58,
-    "ref_price": 27229.0,
+    "ref_price": 27229,
     "notes": "El NQ sube +0,47 % a 27.229 (retrasado, Yahoo) con VIX a la baja (20,9) y semis fuertes tras el lunes, pero el 10Y toca el 5,00 %, el WTI sube +2,9 % por Ormuz y quedan la audiencia a puerta cerrada de Huang (15:00) y el ISM/JOLTS (16:00); sesgo alcista moderado con convicción baja.",
     "result": "up"
   },
@@ -2369,7 +2369,7 @@
     "bias": "down",
     "conv": 38,
     "ifm": 38,
-    "ref_price": 27206.0,
+    "ref_price": 27206,
     "notes": "El NQ cae −0,76 % a 27.206 (retrasado, Yahoo) en una venta amplia de riesgo (ES −0,90 %, YM −0,96 %) por el desplome del bitcoin (≈ −12 %, mínimos de 2024) ligado a temores de seguridad criptográfica por la IA, NVDA −2,7 % ante la comparecencia de Huang en el Senado y megacaps −1/−2 %, con VIX en 20,9 y subida de tipos de la Fed descontada, amortiguado por el 10Y en 5,024 % y el WTI −2,5 %; sesgo bajista con convicción baja-media.",
     "result": "up"
   },
@@ -2473,7 +2473,7 @@
     "bias": "down",
     "conv": 34,
     "ifm": 41,
-    "ref_price": 26578.0,
+    "ref_price": 26578,
     "notes": "Día de FOMC con sesgo bajista débil: el NQ cae −0,51 % a 26.578,00 (retrasado, Yahoo) lastrado por Microsoft (−2,8 % premarket) y el equipo de semis, aunque ha recortado la mitad de la caída con NVDA +1,9 % y el 10Y en 4,975 %; la subida de 25 pb (20:00 CET), el dot plot, el 10-Q de NVIDIA y Broadcom tras el cierre concentran el riesgo.",
     "result": "up"
   },
@@ -2525,7 +2525,7 @@
     "bias": "up",
     "conv": 30,
     "ifm": 50,
-    "ref_price": 26072.0,
+    "ref_price": 26072,
     "notes": "Sesgo alcista débil (rebote técnico): el NQ sube +0,22 % a 26.072,00 (retrasado, Yahoo) tras la caída de más del 3 % del jueves, apoyado en el crudo (−5,3 %), el 10Y a la baja y semis de EE. UU. en verde pese al desplome de los chips asiáticos; VIX en 25,8 y plazo de cierre del gobierno hoy limitan la convicción.",
     "result": "up"
   },
@@ -2577,7 +2577,7 @@
     "bias": "up",
     "conv": 32,
     "ifm": 56,
-    "ref_price": 26455.0,
+    "ref_price": 26455,
     "notes": "Sesgo alcista débil-moderado (42/31/27): el NQ (ya contrato de marzo, NQH27) rebota a 26.455 (+0,74 %, retrasado, Yahoo) liderando frente a ES/YM/RTY gracias a Oracle (+5 % premarket tras batir) y a Meta/MU, con el VIX cediendo a 23,4, aunque el PPI subyacente caliente (+0,4 % frente a +0,2 %) recortó parte de la subida.",
     "result": "down"
   },
@@ -2707,7 +2707,7 @@
     "bias": "down",
     "conv": 45,
     "ifm": 34,
-    "ref_price": 27793.0,
+    "ref_price": 27793,
     "notes": "Sesgo bajista (27/50/23): el NQ (NQH27) cae a 27.793 (−1,36 %, retrasado, Yahoo) y es el índice más débil tras aprobar la Cámara por 331-0 las restricciones a la exportación de chips de IA, con los semis hundidos en premarket (SMH −5,1 %, NVDA −5,2 %, AMD −5,8 %), el 10Y en 5,02 % y el WTI +3,4 %, a la espera de la confianza del consumidor (16:00 CET) y la subasta a 20 años.",
     "result": "up"
   },
@@ -2733,7 +2733,7 @@
     "bias": "down",
     "conv": 32,
     "ifm": 45,
-    "ref_price": 27794.0,
+    "ref_price": 27794,
     "notes": "Sesgo bajista leve con convicción baja (32/40/28): el NQ (NQH27) está plano en 27.794 (−0,07 %, retrasado, Yahoo) pero es el índice más débil, con los semis aún a la baja en premarket (SMH −1,4 %, TSM −2,4 %, AMD −1,8 %), el PCE subyacente en el 3,4 % interanual y el 10Y en 5,02 %, frente al alivio del crudo (WTI −2,9 %) y con la ley de chips pendiente de la decisión de Trump.",
     "result": "up"
   },
@@ -2801,5 +2801,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: festivo de Navidad, sin sesión de contado ni de futuros (2/3/95), no comparable con sesiones reales; sin cotización del NQ desde el jueves ni noticias nuevas desde las 14:45, con la ley de chips aún sin firma confirmada y China sin concretar contramedidas.",
     "result": "flat"
+  },
+  {
+    "date": "2026-12-28",
+    "cp": "pre",
+    "up": 32,
+    "down": 42,
+    "flat": 26,
+    "bias": "down",
+    "conv": 36,
+    "ifm": 37,
+    "ref_price": 28064.25,
+    "notes": "Sesgo bajista moderado con convicción baja (32/42/26): el NQ (NQH27) cae a 28.064,25 (−0,74 %, retrasado, Yahoo) tras el ataque de EE. UU. a Cuba y el anuncio de Trump de que la ley de chips entrará en vigor sin su firma, con los semis a la baja en premarket (SMH −1,6 %, MU −3,0 %, NVDA −1,8 %) y el VIX en 17,07, aunque el NQ ya rebota desde 27.861 y el 10Y está estable en 5,02 %.",
+    "result": null
   }
 ]
