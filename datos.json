@@ -2853,5 +2853,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: bajista leve con convicción baja (34/38/28); el NQ (NQH27) recorta la caída a 28.144,25 (−0,14 %, retrasado) con los semis algo menos débiles en premarket (SMH −0,8 %, AMD −1,1 %, NVDA +0,1 %), el 10Y estable en 5,06 %, el VIX en 15,70 y sin reacción visible a la caída del 0,6 % de los precios de vivienda FHFA de octubre.",
     "result": "down"
+  },
+  {
+    "date": "2026-12-30",
+    "cp": "pre",
+    "up": 41,
+    "down": 33,
+    "flat": 26,
+    "bias": "up",
+    "conv": 32,
+    "ifm": 54,
+    "ref_price": 28153.5,
+    "notes": "Sesgo alcista leve con convicción baja (41/33/26): el NQ (NQH27) sube a 28.153,50 (+0,47 %, retrasado, Yahoo) con rebote de los semis en premarket (SMH +1,1 %, TSMC +2,1 %, AVGO +1,4 %) y el WTI en −2,2 %, pero el 10Y sube al 5,09 % tras una subasta a 7 años floja y las actas de la Fed (20:00 CET) son el principal riesgo, con Irán, Cuba y China abiertos.",
+    "result": null
   }
 ]
