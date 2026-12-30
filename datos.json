@@ -2866,5 +2866,18 @@
     "ref_price": 28153.5,
     "notes": "Sesgo alcista leve con convicción baja (41/33/26): el NQ (NQH27) sube a 28.153,50 (+0,47 %, retrasado, Yahoo) con rebote de los semis en premarket (SMH +1,1 %, TSMC +2,1 %, AVGO +1,4 %) y el WTI en −2,2 %, pero el 10Y sube al 5,09 % tras una subasta a 7 años floja y las actas de la Fed (20:00 CET) son el principal riesgo, con Irán, Cuba y China abiertos.",
     "result": null
+  },
+  {
+    "date": "2026-12-30",
+    "cp": "update",
+    "up": 42,
+    "down": 32,
+    "flat": 26,
+    "bias": "up",
+    "conv": 32,
+    "ifm": 55,
+    "ref_price": null,
+    "notes": "Sin cambio de escenario: alcista leve con convicción baja (42/32/26); el NQ (NQH27) se mantiene en 28.160,75 (+0,50 %, retrasado) con los semis firmes en premarket (SMH +1,1 %, TSMC +2,1 %, NVDA +0,7 %), el 10Y cede a 5,08 %, el VIX está en 15,61 y no hay noticias nuevas relevantes, a la espera del PMI de Chicago (15:45 CET) y de las actas de la Fed (20:00 CET).",
+    "result": null
   }
 ]
