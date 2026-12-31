@@ -2879,5 +2879,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: alcista leve con convicción baja (42/32/26); el NQ (NQH27) se mantiene en 28.160,75 (+0,50 %, retrasado) con los semis firmes en premarket (SMH +1,1 %, TSMC +2,1 %, NVDA +0,7 %), el 10Y cede a 5,08 %, el VIX está en 15,61 y no hay noticias nuevas relevantes, a la espera del PMI de Chicago (15:45 CET) y de las actas de la Fed (20:00 CET).",
     "result": "down"
+  },
+  {
+    "date": "2026-12-31",
+    "cp": "pre",
+    "up": 29,
+    "down": 46,
+    "flat": 25,
+    "bias": "down",
+    "conv": 38,
+    "ifm": 33,
+    "ref_price": 27601.5,
+    "notes": "Sesgo bajista moderado con convicción media-baja (29/46/25): el NQ (NQH27) cae a 27.601,50 (−0,78 %, dato de las 14:05 CET, Yahoo) con los semis débiles en premarket (SMH −0,6 %, MU −1,8 %, NVDA −1,1 %), el 10Y en 5,15 % tras unas actas de la Fed restrictivas, el VIX en 17,92 y el WTI en +5,7 % porque Trump sopesa atacar Irán, en una sesión de fin de año con poca liquidez.",
+    "result": null
   }
 ]
