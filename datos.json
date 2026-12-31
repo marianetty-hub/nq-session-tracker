@@ -2891,7 +2891,7 @@
     "ifm": 33,
     "ref_price": 27601.5,
     "notes": "Sesgo bajista moderado con convicción media-baja (29/46/25): el NQ (NQH27) cae a 27.601,50 (−0,78 %, dato de las 14:05 CET, Yahoo) con los semis débiles en premarket (SMH −0,6 %, MU −1,8 %, NVDA −1,1 %), el 10Y en 5,15 % tras unas actas de la Fed restrictivas, el VIX en 17,92 y el WTI en +5,7 % porque Trump sopesa atacar Irán, en una sesión de fin de año con poca liquidez.",
-    "result": null
+    "result": "down"
   },
   {
     "date": "2026-12-31",
@@ -2904,6 +2904,6 @@
     "ifm": 37,
     "ref_price": null,
     "notes": "Sin cambio de escenario: bajista algo menos marcado (32/42/26); el NQ (NQH27) recorta la caída a 27.700,75 (−0,43 %, dato de las 15:05 CET, Yahoo) con el VIX en 17,60 y las grandes tecnológicas menos débiles en premarket, pero el 10Y sigue en 5,15 %, el WTI sube un 5,3 % por el riesgo de ataque a Irán y los semis siguen cediendo (SMH −0,5 %, NVDA −0,9 %, MU −1,7 %).",
-    "result": null
+    "result": "down"
   }
 ]
