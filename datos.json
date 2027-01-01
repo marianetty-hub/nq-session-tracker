@@ -2917,7 +2917,7 @@
     "ifm": 32,
     "ref_price": 27493.25,
     "notes": "Festivo de Año Nuevo, sin sesión de contado ni de futuros: lateral por ausencia de negociación (2/3/95), no comparable con sesiones reales; ref. 27.493,25 es el cierre del jueves 31-12 (−1,17 %, Yahoo), y el riesgo pasa a la reapertura con el 10Y en 5,21 %, Irán sin ataque inminente según Trump pero no descartado y la ley de chips en vigor desde el 2 de enero sin su firma.",
-    "result": null
+    "result": "flat"
   },
   {
     "date": "2027-01-01",
@@ -2930,6 +2930,6 @@
     "ifm": 32,
     "ref_price": null,
     "notes": "Sin cambio de escenario: festivo de Año Nuevo, sin sesión ni precios nuevos (2/3/95, no comparable con sesiones reales); se corrige que la ley de chips está en vigor desde hoy, 1 de enero, y no desde el 2, sin contramedidas concretas de China, y el riesgo pasa a la reapertura del lunes con Irán y el 10Y en 5,21 %.",
-    "result": null
+    "result": "flat"
   }
 ]
