@@ -2905,5 +2905,18 @@
     "ref_price": null,
     "notes": "Sin cambio de escenario: bajista algo menos marcado (32/42/26); el NQ (NQH27) recorta la caída a 27.700,75 (−0,43 %, dato de las 15:05 CET, Yahoo) con el VIX en 17,60 y las grandes tecnológicas menos débiles en premarket, pero el 10Y sigue en 5,15 %, el WTI sube un 5,3 % por el riesgo de ataque a Irán y los semis siguen cediendo (SMH −0,5 %, NVDA −0,9 %, MU −1,7 %).",
     "result": "down"
+  },
+  {
+    "date": "2027-01-01",
+    "cp": "pre",
+    "up": 2,
+    "down": 3,
+    "flat": 95,
+    "bias": "flat",
+    "conv": 90,
+    "ifm": 32,
+    "ref_price": 27493.25,
+    "notes": "Festivo de Año Nuevo, sin sesión de contado ni de futuros: lateral por ausencia de negociación (2/3/95), no comparable con sesiones reales; ref. 27.493,25 es el cierre del jueves 31-12 (−1,17 %, Yahoo), y el riesgo pasa a la reapertura con el 10Y en 5,21 %, Irán sin ataque inminente según Trump pero no descartado y la ley de chips en vigor desde el 2 de enero sin su firma.",
+    "result": null
   }
 ]
